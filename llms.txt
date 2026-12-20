@@ -18,7 +18,7 @@ A JavaScript/Node.js module providing transliteration functionality for Persian 
 Babak Bandpey — [cocode.dk](https://cocode.dk) | [LinkedIn](https://linkedin.com/in/babakbandpey)
 
 ## License
-Apache-2.0
+MITNC-1.0
 
 ## License
 
